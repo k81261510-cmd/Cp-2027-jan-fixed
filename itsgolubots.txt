@@ -1,0 +1,50 @@
+# Telegram
+pyrofork==2.2.11
+tgcrypto
+pyromod==1.0
+pysocks
+
+# HTTP & scraping
+requests
+cloudscraper
+aiohttp
+aiofiles
+urllib3
+soupsieve
+beautifulsoup4
+certifi
+charset-normalizer
+idna
+
+# Crypto & Security
+pycryptodome
+pyaes
+cryptography
+pyopenssl
+PyJWT
+
+# Video / Media
+yt-dlp
+mutagen
+ffmpeg-python
+ffmpeg
+pillow
+m3u8
+pytube
+
+# Database & Caching
+motor
+pymongo
+umongo
+sqlalchemy
+async-lru
+
+# Flask
+Flask
+gunicorn
+itsdangerous
+
+# Others
+pytz
+colorama
+reportlab
